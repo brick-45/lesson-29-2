@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e7e7e7;
+    font-family: Arial, sans-serif;
+}
+
+
+.title {
+    text-align: center;
+    margin: 40px 0;
+}
+
+/* CARD */
+.block {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 360px;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #00683d;
+    color: white;
+    cursor: pointer;
+}
+
+
+.backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.backdrop.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+.modal {
+    background-color: white;
+    background: url("./imgs/catowl.jfif");
+    width: 420px;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+    border-radius: 8px;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.no-scroll {
+    overflow: hidden;
+}
+
+.buy-now{
+    background-color: #00683d;
+    border: none;
+    color: white;
+    width: 116px;
+    height: 32px;
+    border-radius: 5px;
+    transition-property: border-radius;
+    transition-duration: 0.3s;
+}
+
+.buy-now:hover{
+    border-radius: 100px;
+    background-color: #00311c;
+}

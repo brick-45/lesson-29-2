@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Modal Fix</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <h2 class="title">Featured Product</h2>
+
+    <div class="block">
+        <div class="card">
+            <h3>Wireless Headphones</h3>
+            <p>€99</p>
+            <button data-open-modal>More info</button>
+        </div>
+    </div>
+
+    <div class="backdrop is-hidden" data-modal>
+        <div class="modal">
+            <button class="close" data-close-modal>✕</button>
+            <h4>Wireless Headphones</h4>
+            <p>High quality sound, noise cancelling and long battery life.</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+    </div>
+
+    <script src="modal.js"></script>
+</body>
+
+</html>
